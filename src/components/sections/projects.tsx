@@ -7,14 +7,13 @@ import { ExternalLink, GitBranch } from "lucide-react";
 const PROJECTS = [
   {
     id: 1,
-    title: "AI HR Assistant (Custom Gemini)",
-    category: "Machine Learning",
-    desc: "Sistem kecerdasan buatan berbasis Custom Gemini (Gems) untuk kementerian pemerintah. Menggunakan dokumen regulasi hukum HR sebagai knowledge base untuk menjawab pertanyaan kepegawaian secara akurat.",
-    tech: ["Gemini AI", "Prompt Engineering", "Python"],
-    github: "#",
+    title: "Website UMKM Order Makanan 'Kabita Food'",
+    category: "Web Development",
+    desc: "Proyek ini mencakup seluruh siklus hidup pengembangan sistem (SDLC) untuk UMKM 'Kabita Food'. meliputi tahap analisis kebutuhan untuk memahami proses bisnis, perancangan sistem (desain database dan arsitektur), manajemen proyek untuk memastikan progres berjalan sesuai jadwal, hingga tahap implementasi backend menggunakan Laravel. Saat ini, proyek masih dalam tahap pengembangan aktif dengan fokus pada penyempurnaan fitur backend menggunakan Laravel.",
+    tech: ["PHP", "JavaScript", "CSS", "Bootstrap", "Laravel"],
+    github: "https://github.com/ihsanardians/KabitaFoodOrder",
     demo: "#",
-    image:
-      "https://images.unsplash.com/photo-1620712943543-bcc4688e7485?q=80&w=800&auto=format&fit=crop",
+    image: "/kabita-food.png",
   },
   {
     id: 2,
@@ -176,12 +175,16 @@ export default function Projects() {
                   <div className="flex items-center gap-4 pt-4 border-t border-white/10 mt-auto">
                     <a
                       href={project.github}
+                      target="_blank"
+                      rel="noopener noreferrer"
                       className="flex items-center gap-2 text-xs font-bold text-gray-500 hover:text-white transition-colors uppercase tracking-widest"
                     >
                       <GitBranch className="w-4 h-4" /> Code
                     </a>
                     <a
                       href={project.demo}
+                      target="_blank"
+                      rel="noopener noreferrer"
                       className="flex items-center gap-2 text-xs font-bold text-gray-500 hover:text-cyan-400 transition-colors uppercase tracking-widest ml-auto"
                     >
                       Live Preview <ExternalLink className="w-4 h-4" />

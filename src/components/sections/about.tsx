@@ -35,7 +35,7 @@ export default function About() {
     {
       school: "Universitas Ahmad Dahlan",
       degree: "S1 Informatika",
-      year: "2022 - Sekarang",
+      year: "2022 - 2026",
     },
     {
       school: "SMA Negeri 7 Kota Cirebon",
@@ -85,18 +85,14 @@ export default function About() {
               About Me
             </h2>
             <p className="text-gray-400 text-sm md:text-lg leading-relaxed text-justify md:text-left">
-              Saya adalah seorang mahasiswa semester 8 dari program studi
-              Informatika di Universitas Ahmad Dahlan. Dengan IPK sementara
-              3.80, saya memiliki keterampilan dalam membuat website, serta
-              paham mendalam mengenai Machine Learning Engineer, Data Analis,
-              Software Engineer, Web Development, serta UI/UX. Dikenal sebagai
-              pribadi yang pekerja keras, teliti, dan memiliki kemampuan
-              berpikir kritis dalam memecahkan masalah. Terbukti mampu mengelola
-              waktu dengan baik serta dapat diandalkan untuk bekerja secara
-              mandiri maupun kolaboratif dalam tim, serta memiliki dedikasi
-              tinggi untuk belajar dan berkembang , serta siap untuk
-              berkontribusi secara positif dalam lingkungan akademik maupun
-              profesional.
+              Saya adalah Fresh Graduate Informatika Universitas Ahmad Dahlan
+              dengan IPK 3,81, dengan minat utama pada Web Development, Data,
+              dan Artificial Intelligence/Machine Learning. Berpengalaman dalam
+              pengembangan website menggunakan PHP, Laravel, JavaScript, React,
+              Next.js, dan MySQL, serta memiliki pengalaman dalam data analysis
+              dengan Python, Tableau, dan pengembangan model Machine Learning.
+              Memiliki kemampuan problem solving, berpikir kritis, dan
+              beradaptasi dengan teknologi baru.
             </p>
           </motion.div>
 
@@ -147,22 +143,9 @@ export default function About() {
                     Universitas Ahmad Dahlan
                   </p>
                   <p className="text-cyan-500 text-sm font-medium mt-1">
-                    S1 Informatika
+                    S1 Informatika (IPK 3.81/4.00)
                   </p>
-                  <p className="text-gray-500 text-xs mt-2">2022 - Sekarang</p>
-                </div>
-              </div>
-
-              {/* Item 2: SMA */}
-              <div className="relative pl-8">
-                {/* Dot Indicator */}
-                <div className="absolute w-4 h-4 bg-[#0a0a0a] border-2 border-white/50 rounded-full -left-[9px] top-1.5"></div>
-                <div className="bg-white/5 p-6 rounded-2xl border border-white/10 hover:border-cyan-500/30 transition-colors">
-                  <p className="text-white font-bold text-lg">
-                    SMA Negeri 7 Kota Cirebon
-                  </p>
-                  <p className="text-cyan-500 text-sm font-medium mt-1">IPA</p>
-                  <p className="text-gray-500 text-xs mt-2">2019 - 2022</p>
+                  <p className="text-gray-500 text-xs mt-2">2022 - 2026</p>
                 </div>
               </div>
             </div>

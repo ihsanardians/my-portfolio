@@ -25,13 +25,13 @@ interface ProjectModalProps {
 const PROJECTS: Project[] = [
   {
     id: 1,
-    title: "Sistem Informasi dan PPDB Madrasah",
+    title: "Landing Page Tukangku Jaya Santoso",
     category: "Web Development",
-    desc: "Proyek ini adalah Sistem Informasi dan portal Penerimaan Peserta Didik Baru (PPDB) terintegrasi yang dibangun khusus untuk lembaga TPQ dan MDTU Baiturrahim. Aplikasi ini bertujuan untuk mendigitalisasi profil madrasah, memfasilitasi program kemitraan (donasi), serta memudahkan proses pendaftaran santri baru secara online. Di balik antarmuka publiknya yang interaktif, terdapat Dasbor Admin yang komprehensif untuk mengelola data master (guru dan santri) serta mengatur status buka-tutup pendaftaran secara dinamis. Sistem full-stack ini dikembangkan menggunakan framework Laravel dan database MySQL pada sisi backend, berpadu dengan Tailwind CSS dan JavaScript untuk menghasilkan frontend yang modern, elegan, dan mobile-friendly.",
-    tech: ["PHP", "JavaScript", "CSS", "Tailwind CSS", "Laravel"],
-    github: "https://github.com/ihsanardians/madrasah",
-    demo: "https://hbaiturrahim.my.id",
-    image: "/madrasah.png",
+    desc: "Proyek ini adalah Landing Page yang dibangun menggunakan React dan Tailwind untuk UMKM yang bergerak di bidang kontraktor di Sleman dengan menghadirkan antar muka yang interaktif, responsif, dan SEO Friendly",
+    tech: ["React", "Tailwind CSS"],
+    github: "https://github.com/ihsanardians/tukangku-landing",
+    demo: "https://tukangkujayasantoso.my.id",
+    image: "/tukangku.png",
   },
   {
     id: 2,
@@ -337,10 +337,9 @@ export default function Projects() {
                 key={cat}
                 onClick={() => setActiveFilter(cat)}
                 className={`px-6 py-2 rounded-full text-xs font-bold tracking-widest uppercase transition-all duration-300 border 
-                  ${
-                    activeFilter === cat
-                      ? "bg-white text-black border-white"
-                      : "bg-transparent text-gray-500 border-white/10 hover:border-white/30 hover:text-white"
+                  ${activeFilter === cat
+                    ? "bg-white text-black border-white"
+                    : "bg-transparent text-gray-500 border-white/10 hover:border-white/30 hover:text-white"
                   }`}
               >
                 {cat}

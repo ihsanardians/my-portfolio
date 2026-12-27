@@ -16,7 +16,7 @@ export default function Contact() {
     {
       name: "WhatsApp",
       value: "+62 877-3341-8008",
-      link: "https://wa.me/6287733418008", // Ganti dengan nomormu (tanpa + dan spasi)
+      link: "https://wa.me/6287733418008",
       icon: FaWhatsapp,
       color: "group-hover:text-green-400",
       borderColor: "group-hover:border-green-400/50",

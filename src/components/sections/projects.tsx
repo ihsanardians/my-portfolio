@@ -31,7 +31,7 @@ const PROJECTS: Project[] = [
     tech: ["React", "Tailwind CSS"],
     github: "https://github.com/ihsanardians/tukangku-landing",
     demo: "https://tukangkujayasantoso.my.id",
-    image: "/tukangku.png",
+    image: "/tukangku.webp",
   },
   {
     id: 2,
@@ -43,7 +43,7 @@ const PROJECTS: Project[] = [
     tech: ["React", "Next.js", "Tailwind CSS"],
     github: "https://github.com/ihsanardians/percetakan",
     demo: "https://anjunjaya.vercel.app",
-    image: "/percetakan.png",
+    image: "/percetakan.webp",
   },
   {
     id: 3,
@@ -55,7 +55,7 @@ const PROJECTS: Project[] = [
     tech: ["Laravel", "Tailwind CSS", "React"],
     github: "#",
     demo: "#",
-    image: "/buharum.png",
+    image: "/buharum.webp",
   },
   {
     id: 4,
@@ -79,7 +79,7 @@ const PROJECTS: Project[] = [
     ],
     github: "#",
     demo: "https://colab.research.google.com/drive/1tHZWA3i_Rrn_qigPg9qsRt55acWZneEa?usp=sharing",
-    image: "/prediksi-suhu.png",
+    image: "/prediksi-suhu.webp",
   },
   {
     id: 5,
@@ -99,7 +99,7 @@ const PROJECTS: Project[] = [
     tech: ["Python", "TensorFlow", "Sklearn", "seaborn", "Matplotlib"],
     github: "#",
     demo: "https://colab.research.google.com/drive/1k_Fl7GysllAE84IBmMCgsbCi4N8tHLTk?usp=sharing",
-    image: "/klasifikasi-gender.png",
+    image: "/klasifikasi-gender.webp",
   },
   {
     id: 6,
@@ -113,7 +113,7 @@ const PROJECTS: Project[] = [
     tech: ["PHP", "JavaScript", "CSS", "Bootstrap", "Laravel"],
     github: "https://github.com/ihsanardians/KabitaFoodOrder",
     demo: "https://kabitafood.store",
-    image: "/kabita-food.png",
+    image: "/kabita-food.webp",
   },
   {
     id: 7,
@@ -125,7 +125,7 @@ const PROJECTS: Project[] = [
     tech: ["React", "Next.js", "Tailwind CSS"],
     github: "https://github.com/ihsanardians/my-portfolio",
     demo: "#",
-    image: "/portofolio.png",
+    image: "/portofolio.webp",
   },
   {
     id: 8,
@@ -140,7 +140,7 @@ const PROJECTS: Project[] = [
     tech: ["Python", "Tableau"],
     github: "#",
     demo: "https://public.tableau.com/shared/P8Y9XTJ8H?:display_count=n&:origin=viz_share_link",
-    image: "/dashboard-influencer.png",
+    image: "/dashboard-influencer.webp",
   },
   {
     id: 9,
@@ -157,7 +157,7 @@ const PROJECTS: Project[] = [
     tech: ["HTML", "CSS", "MySQL"],
     github: "https://github.com/ihsanardians/diginews",
     demo: "#",
-    image: "/portal-berita.png",
+    image: "/portal-berita.webp",
   },
 ];
 
